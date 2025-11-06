@@ -1,0 +1,38 @@
+h1 {
+	text-align: center;
+	color: green;
+}
+
+h2 {
+	text-align: center;
+	color: blue;
+}
+
+h3 {
+	text-align: right;
+}
+
+tr:hover{
+	background-color: A327F5;
+}
+
+h5 {
+	font-family: courier;
+	
+}
+
+p2{
+	border: 2px solid red;
+}
+
+p3{
+	border: 2px solid lightblue;
+}
+
+p4{
+	border: 2px solid yellow;
+}
+
+img.center{
+	img-align: center;
+}
